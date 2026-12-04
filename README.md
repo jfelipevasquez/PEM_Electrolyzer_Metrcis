@@ -1,9 +1,5 @@
 # PEM Electrolyzer Metrics
 
-<p align="center">
-  <img src="hydrogen.png" alt="PEM Electrolyzer Metrics" width="120">
-</p>
-
 Desktop calculator that simulates the electrochemical performance of a PEM (Proton Exchange Membrane) water electrolyzer. Built with Python and CustomTkinter.
 
 ## Overview
@@ -139,7 +135,6 @@ pyinstaller Electrolizador.spec
 ├── Electrolizador.exe    # Pre-built Windows executable
 ├── Electrolizador.spec   # PyInstaller build configuration
 ├── hydrogen.ico          # Application icon (Windows)
-├── hydrogen.png          # Application icon (source image)
 └── README.md
 ```
 
