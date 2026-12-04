@@ -138,6 +138,11 @@ pyinstaller Electrolizador.spec
 └── README.md
 ```
 
+## Contributors
+
+- **[Juan Felipe Vásquez Uribe](https://github.com/jfelipevasquez)** — Electrochemical model and calculations
+- **[Felipe Zanoni da Rosa](https://github.com/fezarosa-dev)** — Software development and GUI implementation
+
 ## References
 
 - Nafion membrane conductivity model: Springer, T.E., Zawodzinski, T.A., Gottesfeld, S. (1991). *Polymer Electrolyte Fuel Cell Model*. Journal of The Electrochemical Society.
